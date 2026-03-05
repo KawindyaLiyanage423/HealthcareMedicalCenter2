@@ -1,0 +1,18 @@
+﻿<UserControl x:Class="HealthcareMedicalCenter2.DocDashboard"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:HealthcareMedicalCenter2"
+             mc:Ignorable="d" 
+             d:DesignHeight="587" d:DesignWidth="1052">
+    <Grid Background="White">
+        <Rectangle HorizontalAlignment="Left" Height="203" Margin="30,31,0,0" Stroke="Black" VerticalAlignment="Top" Width="285"/>
+        <Rectangle HorizontalAlignment="Left" Height="203" Margin="366,31,0,0" Stroke="Black" VerticalAlignment="Top" Width="285"/>
+        <Rectangle HorizontalAlignment="Left" Height="203" Margin="712,31,0,0" Stroke="Black" VerticalAlignment="Top" Width="285"/>
+        <Label Content="Highest Sale Medicine" HorizontalAlignment="Left" Margin="42,46,0,0" VerticalAlignment="Top" Width="259" Height="64" FontSize="24" FontWeight="Bold" Foreground="#FFACCCD4" Background="{x:Null}"/>
+        <Label Content="Lowest Sale Medicine" HorizontalAlignment="Left" Margin="379,47,0,0" VerticalAlignment="Top" Width="259" Height="64" FontSize="24" FontWeight="Bold" Foreground="#FFACCCD4" Background="{x:Null}"/>
+        <Label Content="Total Registered Patients" HorizontalAlignment="Left" Margin="725,46,0,0" VerticalAlignment="Top" Width="259" Height="64" FontSize="24" FontWeight="Bold" Foreground="#FFACCCD4" Background="{x:Null}"/>
+
+    </Grid>
+</UserControl>

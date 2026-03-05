@@ -1,0 +1,415 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\pharamcistdashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\pharamcistdashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\doctordashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\doctordashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\pharamcistdashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\pharamcistdashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\doctordashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\doctordashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\managepaatients.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\managepaatients.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\managepaatients.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\managepaatients.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\manageinventory.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\manageinventory.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\managesuppliers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\managesuppliers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\stock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\stock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\managesuppliers.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\managesuppliers.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\manageinventory.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\manageinventory.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\suppliers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\suppliers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\suppliers.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\suppliers.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\manageprescription.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\manageprescription.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\patientbill.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\patientbill.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\manageprescription.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\manageprescription.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\patientbill.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\patientbill.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|c:\\users\\omantha\\source\\repos\\healthcaremedicalcenter2\\healthcaremedicalcenter2\\viewprescription.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\viewprescription.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|c:\\users\\omantha\\source\\repos\\healthcaremedicalcenter2\\healthcaremedicalcenter2\\patientdetails.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\patientdetails.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\healthcaremedicalcenter2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|c:\\users\\omantha\\source\\repos\\healthcaremedicalcenter2\\healthcaremedicalcenter2\\reports.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\reports.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|c:\\users\\omantha\\source\\repos\\healthcaremedicalcenter2\\healthcaremedicalcenter2\\viewprescription.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\viewprescription.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|c:\\users\\omantha\\source\\repos\\healthcaremedicalcenter2\\healthcaremedicalcenter2\\reports.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABAB011F-6883-4E42-A44C-8E52DCDBE256}|HealthcareMedicalCenter2\\HealthcareMedicalCenter2.csproj|solutionrelative:healthcaremedicalcenter2\\reports.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PatientDetails.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PatientDetails.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\PatientDetails.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PatientDetails.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\PatientDetails.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-14T20:57:36.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Reports.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Reports.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\Reports.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Reports.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\Reports.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwCYAAADBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-14T13:20:20.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Reports.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Reports.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\Reports.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Reports.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\Reports.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-14T12:28:13.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ViewPrescription.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ViewPrescription.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ViewPrescription.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ViewPrescription.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ViewPrescription.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAkwDcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-14T07:22:51.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ViewPrescription.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ViewPrescription.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ViewPrescription.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ViewPrescription.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ViewPrescription.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-14T07:10:57.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PatientBill.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PatientBill.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\PatientBill.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PatientBill.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\PatientBill.xaml.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAANYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T14:34:49.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ManagePrescription.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManagePrescription.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ManagePrescription.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManagePrescription.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ManagePrescription.xaml.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAAAIMAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T22:07:24.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PatientBill.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PatientBill.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\PatientBill.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PatientBill.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\PatientBill.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-09T18:50:34.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ManagePrescription.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManagePrescription.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ManagePrescription.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManagePrescription.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ManagePrescription.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-09T18:01:51.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Suppliers.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Suppliers.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\Suppliers.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Suppliers.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\Suppliers.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwCAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T20:35:52.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Suppliers.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Suppliers.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\Suppliers.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Suppliers.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\Suppliers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T20:28:25.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManageInventory.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManageInventory.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ManageInventory.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManageInventory.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ManageInventory.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAADBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T17:55:32.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManageSuppliers.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManageSuppliers.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ManageSuppliers.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManageSuppliers.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ManageSuppliers.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwEwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T17:15:20.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DoctorDashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\DoctorDashboard.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\DoctorDashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\DoctorDashboard.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\DoctorDashboard.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T10:43:12.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Stock.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Stock.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\Stock.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\Stock.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\Stock.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T10:42:01.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageSuppliers.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManageSuppliers.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ManageSuppliers.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManageSuppliers.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ManageSuppliers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T10:40:54.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManageInventory.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManageInventory.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ManageInventory.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManageInventory.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ManageInventory.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T10:39:27.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManagePaatients.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManagePaatients.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ManagePaatients.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManagePaatients.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ManagePaatients.xaml.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAkwNUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T10:37:16.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PharamcistDashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PharamcistDashboard.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\PharamcistDashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PharamcistDashboard.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\PharamcistDashboard.xaml.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T10:35:31.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManagePaatients.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManagePaatients.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\ManagePaatients.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\ManagePaatients.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\ManagePaatients.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T10:34:07.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PharamcistDashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PharamcistDashboard.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\PharamcistDashboard.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\PharamcistDashboard.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\PharamcistDashboard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T10:22:59.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorDashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\DoctorDashboard.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\DoctorDashboard.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\DoctorDashboard.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\DoctorDashboard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T10:19:03.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\MainWindow.xaml",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T10:07:20.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HealthcareMedicalCenter2\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\OMANTHA\\source\\repos\\HealthcareMedicalCenter2\\HealthcareMedicalCenter2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "HealthcareMedicalCenter2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T10:07:20.345Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+﻿<UserControl x:Class="HealthcareMedicalCenter2.PatientDetails"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:HealthcareMedicalCenter2"
+             mc:Ignorable="d" 
+             d:DesignHeight="857" d:DesignWidth="1052">
+    <Grid Background="#F5F5F5" Margin="20">
+        <!-- Header Section -->
+        <Border Background="#0078D7" Height="60" CornerRadius="10" Margin="0,0,0,20">
+            <TextBlock Text="Manage Patient Details" VerticalAlignment="Center" HorizontalAlignment="Center"
+                       Foreground="White" FontWeight="Bold" FontSize="20"/>
+        </Border>
+
+        <!-- Patient Search Section -->
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="2,55,0,0">
+            <Label Content="Patient ID" FontSize="16" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <TextBox x:Name="txtPatientId" Width="200" Height="35" FontSize="16" Margin="0,0,10,0"/>
+            <Button Content="Search" x:Name="btnSearch" Width="120" Height="35" FontSize="14" Background="#28A745"
+                    Foreground="White" VerticalAlignment="Center" Margin="0,0,10,0" Click="btnSearch_Click"/>
+            <Button Content="Refresh" x:Name="btnRefresh" Width="120" Height="35" FontSize="14" Background="#FF5FC1DA"
+                    Foreground="White" VerticalAlignment="Center" Click="btnRefresh_Click"/>
+        </StackPanel>
+
+        <!-- Patient Details List Section -->
+        <Border Background="White" CornerRadius="10" Padding="10" Margin="0,120,0,20">
+            <ListView x:Name="lvPatientDetails" FontSize="16" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Header="Patient ID" DisplayMemberBinding="{Binding P_ID}" Width="100"/>
+                        <GridViewColumn Header="Patient Name" DisplayMemberBinding="{Binding P_Name}" Width="200"/>
+                        <GridViewColumn Header="Contact No" DisplayMemberBinding="{Binding Contact}" Width="150"/>
+                        <GridViewColumn Header="Date of Birth" DisplayMemberBinding="{Binding DOB}" Width="150"/>
+                        <GridViewColumn Header="Address" DisplayMemberBinding="{Binding Address}" Width="250"/>
+                        <GridViewColumn Header="Gender" DisplayMemberBinding="{Binding Gender}" Width="100"/>
+                    </GridView>
+                </ListView.View>
+            </ListView>
+        </Border>
+
+    </Grid>
+</UserControl>

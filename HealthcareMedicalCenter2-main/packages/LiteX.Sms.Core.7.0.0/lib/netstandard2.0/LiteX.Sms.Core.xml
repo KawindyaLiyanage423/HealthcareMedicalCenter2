@@ -1,0 +1,194 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LiteX Sms Core</name>
+    </assembly>
+    <members>
+        <member name="T:LiteX.Sms.Core.LiteXSmsDefaults">
+            <summary>
+            LiteX sms Defaults
+            </summary>
+        </member>
+        <member name="P:LiteX.Sms.Core.LiteXSmsDefaults.EnableLogging">
+            <summary>
+            Gets default Enable Logging
+            </summary>
+        </member>
+        <member name="T:LiteX.Sms.Core.ServiceCollectionExtensions">
+            <summary>
+            Service collection extensions.
+            </summary>
+        </member>
+        <member name="M:LiteX.Sms.Core.ServiceCollectionExtensions.AddSettings``1(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Action{``0})">
+            <summary>
+            Add settings as singleton
+            </summary>
+            <param name="services">services</param>
+            <param name="options">config options</param>
+            <returns></returns>
+        </member>
+        <member name="M:LiteX.Sms.Core.ServiceCollectionExtensions.GetSettings``1(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.String)">
+            <summary>
+            Get config settings from configuration file (appSettings)
+            </summary>
+            <param name="services">services</param>
+            <param name="sectionName">section Name</param>
+            <returns></returns>
+        </member>
+        <member name="T:LiteX.Sms.Core.ILiteXSmsProviderFactory">
+            <summary>
+            LiteX sms provider factory interface
+            </summary>
+        </member>
+        <member name="M:LiteX.Sms.Core.ILiteXSmsProviderFactory.GetSmsProvider(System.String)">
+            <summary>
+            Get sms provider
+            </summary>
+            <param name="name">Name of the provider</param>
+            <returns></returns>
+        </member>
+        <member name="T:LiteX.Sms.Core.LiteXSmsProviderFactory">
+            <summary>
+            LiteX sms provider factory
+            </summary>
+        </member>
+        <member name="F:LiteX.Sms.Core.LiteXSmsProviderFactory._providers">
+            <summary>
+            List of providers
+            </summary>
+        </member>
+        <member name="M:LiteX.Sms.Core.LiteXSmsProviderFactory.#ctor(System.Collections.Generic.IEnumerable{LiteX.Sms.Core.ILiteXSmsSender})">
+            <summary>
+            LiteX sms provider factory
+            </summary>
+            <param name="providers">The list of providers</param>
+        </member>
+        <member name="M:LiteX.Sms.Core.LiteXSmsProviderFactory.GetSmsProvider(System.String)">
+            <summary>
+            Get sms provider
+            </summary>
+            <param name="name">The name of provider</param>
+            <returns></returns>
+        </member>
+        <member name="T:LiteX.Sms.Core.ILiteXSmsSender">
+            <summary>
+            LiteX Sms sender
+            </summary>
+        </member>
+        <member name="P:LiteX.Sms.Core.ILiteXSmsSender.SmsProviderType">
+            <summary>
+            Gets the type of the sms provider.
+            </summary>
+            <value>The type of the sms provider.</value>
+        </member>
+        <member name="P:LiteX.Sms.Core.ILiteXSmsSender.ProviderName">
+            <summary>
+            Provider name.
+            </summary>
+        </member>
+        <member name="M:LiteX.Sms.Core.ILiteXSmsSender.SendSms(System.String,System.String)">
+            <summary>
+            Send a sms
+            </summary>
+            <param name="toPhoneNumber">E.164 formatted phone number, e.g. +16175551212</param>
+            <param name="messageText">message</param>
+        </member>
+        <member name="M:LiteX.Sms.Core.ILiteXSmsSender.MakeCall(System.String,System.String)">
+            <summary>
+            Send an sms via voice call
+            </summary>
+            <param name="toPhoneNumber">E.164 formatted phone number, e.g. +11234567890</param>
+            <param name="digitsToSend">digits to send</param>
+        </member>
+        <member name="T:LiteX.Sms.Core.ILiteXSmsSenderAsync">
+            <summary>
+            LiteX Sms sender async
+            </summary>
+        </member>
+        <member name="M:LiteX.Sms.Core.ILiteXSmsSenderAsync.SendSmsAsync(System.String,System.String)">
+            <summary>
+            Send a sms
+            </summary>
+            <param name="toPhoneNumber">E.164 formatted phone number, e.g. +16175551212</param>
+            <param name="messageText">message</param>
+        </member>
+        <member name="M:LiteX.Sms.Core.ILiteXSmsSenderAsync.MakeCallAsync(System.String,System.String)">
+            <summary>
+            Send an sms via voice call
+            </summary>
+            <param name="toPhoneNumber">E.164 formatted phone number, e.g. +11234567890</param>
+            <param name="digitsToSend">digits to send</param>
+        </member>
+        <member name="T:LiteX.Sms.Core.LiteXResult">
+            <summary>
+            LiteX Result
+            </summary>
+        </member>
+        <member name="P:LiteX.Sms.Core.LiteXResult.Errors">
+            <summary>
+            Errors 
+            </summary>
+        </member>
+        <member name="P:LiteX.Sms.Core.LiteXResult.Messages">
+            <summary>
+            Messages 
+            </summary>
+        </member>
+        <member name="P:LiteX.Sms.Core.LiteXResult.Success">
+            <summary>
+            Result successful or not
+            </summary>
+        </member>
+        <member name="T:LiteX.Sms.Core.LiteXResult`1">
+            <summary>
+            LiteX Result
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="P:LiteX.Sms.Core.LiteXResult`1.Data">
+            <summary>
+            Result data
+            </summary>
+        </member>
+        <member name="T:LiteX.Sms.Core.LiteXSmsConfig">
+            <summary>
+            Base config for all sms providers
+            </summary>
+        </member>
+        <member name="P:LiteX.Sms.Core.LiteXSmsConfig.EnableLogging">
+            <summary>
+            Enable Logging
+            </summary>
+        </member>
+        <member name="T:LiteX.Sms.Core.SmsProviderType">
+            <summary>
+            Sms provider type.
+            </summary>
+        </member>
+        <member name="F:LiteX.Sms.Core.SmsProviderType.Twilio">
+            <summary>
+            Twilio
+            </summary>
+        </member>
+        <member name="F:LiteX.Sms.Core.SmsProviderType.Plivo">
+            <summary>
+            Plivo
+            </summary>
+        </member>
+        <member name="F:LiteX.Sms.Core.SmsProviderType.Nexmo">
+            <summary>
+            Nexmo
+            </summary>
+        </member>
+        <member name="F:LiteX.Sms.Core.SmsProviderType.Sinch">
+            <summary>
+            Sinch
+            </summary>
+        </member>
+        <member name="F:LiteX.Sms.Core.SmsProviderType.Other">
+            <summary>
+            Other, for custom or other provider
+            </summary>
+        </member>
+    </members>
+</doc>

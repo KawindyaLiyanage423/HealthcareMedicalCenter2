@@ -1,0 +1,41 @@
+﻿<UserControl x:Class="HealthcareMedicalCenter2.Suppliers"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:HealthcareMedicalCenter2"
+             mc:Ignorable="d" 
+             d:DesignHeight="587" d:DesignWidth="1052">
+    <Grid Background="#F5F5F5" Margin="20">
+        <!-- Header Section -->
+        <Border Background="#0078D7" Height="60" CornerRadius="10" Margin="0,0,0,20">
+            <TextBlock Text="Manage Suppliers" VerticalAlignment="Center" HorizontalAlignment="Center"
+                       Foreground="White" FontWeight="Bold" FontSize="20"/>
+        </Border>
+
+        <!-- Supplier Search Section -->
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="0,56,0,0">
+            <Label Content="Supplier Name" FontSize="16" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <TextBox Name="txtSupplierName" Width="200" Height="35" FontSize="16" Margin="0,0,10,0"/>
+            <Button Content="Search" Name="btnSearch" Width="120" Height="35" FontSize="14" Background="#28A745"
+                    Foreground="White" VerticalAlignment="Center" Margin="0,0,10,0" Click="btnSearch_Click"/>
+            <Button Content="Refresh" Name="btnRefresh" Width="120" Height="35" FontSize="14" Background="#FF5FC1DA"
+                    Foreground="White" VerticalAlignment="Center" Click="btnRefresh_Click"/>
+        </StackPanel>
+
+        <!-- Supplier List Section -->
+        <Border Background="White" CornerRadius="10" Padding="10" Margin="0,120,0,20">
+            <ListView x:Name="SupplierList" FontSize="16">
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Header="Supplier ID" DisplayMemberBinding="{Binding S_ID}" Width="100"/>
+                        <GridViewColumn Header="Supplier Name" DisplayMemberBinding="{Binding S_Name}" Width="200"/>
+                        <GridViewColumn Header="Contact No" DisplayMemberBinding="{Binding S_Contact}" Width="150"/>
+                        <GridViewColumn Header="Address" DisplayMemberBinding="{Binding S_Address}" Width="250"/>
+                    </GridView>
+                </ListView.View>
+            </ListView>
+        </Border>
+
+    </Grid>
+</UserControl>

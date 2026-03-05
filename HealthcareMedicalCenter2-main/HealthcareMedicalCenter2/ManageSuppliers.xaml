@@ -1,0 +1,35 @@
+﻿<UserControl x:Class="HealthcareMedicalCenter2.ManageSuppliers"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:HealthcareMedicalCenter2"
+             mc:Ignorable="d" 
+             d:DesignHeight="587" Width="1055">
+    <Grid Background="White" Margin="0,0,90,0" >
+        <Label Content="Supplier Id" HorizontalAlignment="Left" Margin="25,20,0,0" VerticalAlignment="Top" FontSize="15"/>
+        <TextBox Name="txtSupplierId" HorizontalAlignment="Left" Margin="25,50,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="223" FontSize="15" Height="34"/>
+        <Label Content="Supplier name" HorizontalAlignment="Left" Margin="25,96,0,0" VerticalAlignment="Top" FontSize="16"/>
+        <TextBox Name="txtSupplierName" HorizontalAlignment="Left" Margin="25,127,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="223" FontSize="16" Height="32" RenderTransformOrigin="0.488,0.531"/>
+        <Label Content="Contact no" HorizontalAlignment="Left" Margin="25,168,0,0" VerticalAlignment="Top" FontSize="16"/>
+        <TextBox Name="txtContactNo" HorizontalAlignment="Left" Margin="25,199,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="223" FontSize="16" Height="32"/>
+        <Label Content="Address" HorizontalAlignment="Left" Margin="25,245,0,0" VerticalAlignment="Top" FontSize="16"/>
+        <TextBox Name="txtAddress" HorizontalAlignment="Left" Margin="25,276,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="223" FontSize="16" Height="32"/>
+        <Button Content="Add" x:Name="btnAdd" HorizontalAlignment="Left" Height="32" Margin="25,329,0,0" VerticalAlignment="Top" Width="140" FontSize="14" Background="#FF5FC1DA" Foreground="#FF121919" Click="btnAdd_Click"/>
+        <Button Content="Update" x:Name="btnUpdate" HorizontalAlignment="Left" Height="33" Margin="178,329,0,0" VerticalAlignment="Top" Width="139" FontSize="14" Background="#FF848CBB" Foreground="#FF121919" Click="btnUpdate_Click"/>
+        <Button Content="Delete" x:Name="btnDelete" HorizontalAlignment="Left" Height="33" Margin="26,386,0,0" VerticalAlignment="Top" Width="139" FontSize="14" Background="#FFEC4D4D" Foreground="#FF121919" Click="btnDelete_Click"/>
+        <Button Content="Clear" x:Name="btnClear" HorizontalAlignment="Left" Height="33" Margin="178,386,0,0" VerticalAlignment="Top" Width="139" FontSize="14" Background="#FFE28F48" Foreground="#FF121919"/>
+        <ListView Name="suppliersList"  Margin="338,30,159,150">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Supplier Id" DisplayMemberBinding="{Binding S_ID}"/>
+                    <GridViewColumn Header="Supplier Name" DisplayMemberBinding="{Binding S_Name}"/>
+                    <GridViewColumn Header="Contact no" DisplayMemberBinding="{Binding S_Contact}"/>
+                    <GridViewColumn Header="Address" DisplayMemberBinding="{Binding S_Address}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+
+    </Grid>
+</UserControl>
